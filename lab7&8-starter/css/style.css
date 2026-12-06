@@ -6,17 +6,17 @@
   outline: 3px solid var(--bs-primary-border);
 }
 :root {
-  --bs-primary-bg: #69253F;
-  --bs-primary-fg: #69253F;
-  --bs-primary-fg-emphasis: #4B1B2D;
-  --bs-primary-border: #69253F;
+  --bs-primary-bg: pink;
+  --bs-primary-fg: pink;
+  --bs-primary-fg-emphasis: pink;
+  --bs-primary-border: pinkF;
   --bs-primary-focus-ring: #B23C6B;
   --bs-primary-contrast: #FFFFFF;
 }
 
 .btn-solid.theme-primary {
-  --bs-theme-bg: #69253F;
-  --bs-theme-border: #69253F;
+  --bs-theme-bg: pink;
+  --bs-theme-border: #pink;
   --bs-theme-contrast: #FFFFFF;
 }
 /* Make keyboard focus clearly visible */
