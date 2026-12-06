@@ -1,0 +1,21 @@
+/* Provided. You may add to it. */
+.is-saved {
+  outline: 3px solid var(--bs-primary-border);
+}
+.filter-btn.is-active {
+  outline: 3px solid var(--bs-primary-border);
+}
+:root {
+  --bs-primary-bg: #69253F;
+  --bs-primary-fg: #69253F;
+  --bs-primary-fg-emphasis: #4B1B2D;
+  --bs-primary-border: #69253F;
+  --bs-primary-focus-ring: #B23C6B;
+  --bs-primary-contrast: #FFFFFF;
+}
+
+.btn-solid.theme-primary {
+  --bs-theme-bg: #69253F;
+  --bs-theme-border: #69253F;
+  --bs-theme-contrast: #FFFFFF;
+}
