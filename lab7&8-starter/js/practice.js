@@ -8,9 +8,9 @@ function show(text) {
   results.appendChild(li);
 }
 
-// Task 1 is Variables and template strings
-const studentName = "Lindsay";
-const city = "Mississauga";
+// Task 1 : Variables and template strings
+const studentName = "Lindsay Abigail Karyadi";
+const city = "Mississauga, Ontario";
 
 let visits = 0;
 visits = visits + 1;
@@ -18,7 +18,7 @@ visits = visits + 1;
 show(`Hello, ${studentName} from ${city}. Visits: ${visits}.`);
 
 
-// Task 2 is Function and conditional statements.
+// Task 2 : Function and conditional statements.
 function ticketLabel(age) {
   if (age < 12) {
     return "Child";
@@ -34,7 +34,7 @@ show(`Age 30: ${ticketLabel(30)}`);
 show(`Age 70: ${ticketLabel(70)}`);
 
 
-// Task 3 is Array and loop.
+// Task 3 : Array and loop.
 const places = [
   "Jakarta",
   "Toronto",
@@ -51,7 +51,7 @@ for (const place of places) {
 }
 
 
-// Task 4 is Array of objects.
+// Task 4 : Array of objects.
 const cafeItems = [
   { title: "Matcha Latte", category: "Drinks", price: 4 },
   { title: "Croissant Imported from France", category: "Snacks", price: 3 },
@@ -64,7 +64,7 @@ for (const item of cafeItems) {
 }
 
 
-// Task 5 is Calculate the total price.
+// Task 5 : Calculate the total price.
 function totalPrice(items) {
   let total = 0;
 
