@@ -19,3 +19,9 @@
   --bs-theme-border: #69253F;
   --bs-theme-contrast: #FFFFFF;
 }
+/* Make keyboard focus clearly visible */
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #b76e91;
+  outline-offset: 3px;
+}
